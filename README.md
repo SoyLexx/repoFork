@@ -1,3 +1,8 @@
-Extensión hecha por AlejandroHerreroGanso
+# Proyecto para probar el Fork
 
-Desarrollo de una parte experimental
+----
+Añade aquí debajo tus comentarios:
+
+Extensión hecha por Alejandro Herrero Ganso.
+
+<!-- A partir de aquí (esta línea no se muestra) -->
